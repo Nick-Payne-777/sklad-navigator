@@ -1,7 +1,8 @@
+import { useState, useEffect, useRef } from 'react'
 import { ArrowLeft, Search, ScanLine, Edit2, X, Plus, Trash2, Check, Layers } from 'lucide-react'
 import { TransformWrapper, TransformComponent } from 'react-zoom-pan-pinch'
 import { supabase, UserProfile } from '../supabase'
-import { Department } from './DepartmentsScreen'
+import type { Department } from './DepartmentsScreen'
 import { logAction } from '../utils/history'
 
 export interface StorageUnit {
@@ -126,7 +127,6 @@ export default function DepartmentMapView({
 
     setUnits(prev => prev.map(u => (u.id === draggingId ? { ...u, x: nextX, y: nextY } : u)))
   }
-
   const handlePointerUp = async (e: React.PointerEvent) => {
     if (!draggingId) return
     try {
@@ -353,3 +353,6 @@ export default function DepartmentMapView({
     </div>
   )
 }
+
+export const StorageUnit = {} as any
+export const UnitItem = {} as any
