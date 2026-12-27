@@ -2,7 +2,7 @@ import { createClient } from '@supabase/supabase-js'
 
 const projectId = 'qidhjkzwjppzanqncmcj'
 const supabaseUrl = `https://${projectId}.supabase.co`
-const supabaseAnonKey = 'sb_publishable_DFBXBb-pcAU9148MCSqqVg_SIrh5117'
+const supabaseAnonKey = 'https://qidhjkzwjppzanqncmcj.supabase.co/rest/v1/'
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey)
 
