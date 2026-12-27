@@ -73,7 +73,7 @@ export default function Login() {
                 placeholder="Введите выданный логин"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                style={{ border: 'none', background: 'transparent', outline: 'none', width: '100%', fontSize: '15px' }}
+                style={{ border: 'none', background: 'transparent', color: '#0f172a', outline: 'none', width: '100%', fontSize: '15px' }}
               />
             </div>
           </div>
@@ -90,7 +90,7 @@ export default function Login() {
                 placeholder="••••••••"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                style={{ border: 'none', background: 'transparent', outline: 'none', width: '100%', fontSize: '15px' }}
+                style={{ border: 'none', background: 'transparent', color: '#0f172a', outline: 'none', width: '100%', fontSize: '15px' }}
               />
             </div>
           </div>
